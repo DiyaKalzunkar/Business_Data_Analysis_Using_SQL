@@ -85,6 +85,9 @@ Business_Data_Analysis_Using_SQL/
 │   ├── 05_aggregate_functions.sql
 │   └── 06_joins_and_analysis.sql
 │
+├── Results/
+│   └── business_insights.md
+│
 └── README.md
 ```
 
@@ -108,7 +111,6 @@ Business_Data_Analysis_Using_SQL/
 This project demonstrates how SQL can be used to analyze structured business data and generate meaningful information about revenue, customers, products, and sales performance.
 
 It helped develop practical knowledge of relational databases, SQL queries, joins, aggregate functions, and business data analysis.
-
 
 **Project Type:** Academic / Internship Learning Project  
 **Dataset:** Sample data created for demonstration purposes
